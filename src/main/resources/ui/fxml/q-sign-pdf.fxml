@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:id="vBox" alignment="TOP_CENTER" prefHeight="306.0" prefWidth="420.0"
+      xmlns="http://javafx.com/javafx/21.0.9" fx:controller="org.vgca.qsignpdf.controller.MainController">
+    <children>
+        <MenuBar prefHeight="28.0" prefWidth="421.0">
+            <menus>
+                <Menu mnemonicParsing="false" text="Tệp tin">
+                    <items>
+                        <MenuItem fx:id="openMenuItem" mnemonicParsing="false" text="Mở"/>
+                        <MenuItem fx:id="closeMenuItem" mnemonicParsing="false" text="Đóng"/>
+                        <MenuItem fx:id="quitMenuItem" mnemonicParsing="false" text="Thoát"/>
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Chữ ký số">
+                    <items>
+                        <CheckMenuItem fx:id="panelMenuItem" mnemonicParsing="false" text="Bảng chữ ký số"/>
+                        <MenuItem fx:id="configMenuItem" mnemonicParsing="false" text="Cấu hình"/>
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Trợ giúp">
+                    <items>
+                        <MenuItem fx:id="aboutMenuItem" mnemonicParsing="false" text="Về chúng tôi"/>
+                        <MenuItem fx:id="homeMenuItem" mnemonicParsing="false" text="Trang chủ"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </children>
+</VBox>

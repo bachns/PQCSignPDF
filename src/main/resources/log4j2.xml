@@ -1,0 +1,6 @@
+<Loggers>
+    <Logger name="org.apache.pdfbox" level="WARN" />
+    <Root level="INFO">
+        <AppenderRef ref="Console" />
+    </Root>
+</Loggers>
